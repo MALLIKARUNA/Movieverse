@@ -12,13 +12,14 @@ const Search = () => {
     }, [])
 
     return (
-        <div className="mt-6 flex justify-center ">
+        <div className="mt-9 flex justify-center ">
             <div className="flex w-full max-w-xl overflow-hidden rounded-lg border border-gray-300 bg-white">
                 <input type="text" placeholder={placeholders[Index]} className=" w-full font-bold  px-4 py-3 " />
                 <button className="bg-red-500 px-4 py-3 font-semibold text-white hover:bg-red-600">
                     Search
                 </button>
             </div>
+
         </div>
     )
 }
