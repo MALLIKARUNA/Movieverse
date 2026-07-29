@@ -1,5 +1,3 @@
-import React from 'react'
-
 const MovieCard = () => {
     return (
         <div>
@@ -31,7 +29,36 @@ const MovieCard = () => {
 
                     <p className='px-2'>Jana Nayagan</p>
                 </div>
+                <div className='relative overflow-hidden w-40 m-2'>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42c-du5iVK7RklGe5jqG7Ja5d3l71QYDXbHrMtLZpCA&s" className='w-40 h-50 px-2' alt="" />
 
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1'>
+                        8.8
+                    </p>
+                    <p className='px-2'>Lucky Basker</p>
+                </div>
+                {/* <div >
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREg7A-Vlx2TWbUvwDxRFygtuBEUNKoXU7Led-OvgTGVw&s=10" className='w-40 h-50 px-2' alt="" />
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-71 right-30 rounded px-1'>
+                        8.7
+                    </p>
+                    <p className='px-2'>Lucky Basker</p>
+                </div> */}
+                <div className='relative overflow-hidden w-40 m-2'>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzPO1uomnK-u3F6f4v2MrBkTDPRq-371ZLjaicxWXuRQ&s=10" className=' rounded-lg w-40 h-50 px-2' alt="" />
+
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1'>
+                        6.5
+                    </p>
+                    <p className='px-2'>KD</p>
+                </div>
+                <div className='relative overflow-hidden w-40 m-2'>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFv52jxZ_axPafvvOtg5JsxYCEx2JYsAgEZnUDusyf7w&s=10" className=' rounded-lg w-40 h-50 px-2' alt="" />
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1'>
+                        9.9
+                    </p>
+                    <p className='px-2'>Kantara</p>
+                </div>
             </div>
         </div>
     )

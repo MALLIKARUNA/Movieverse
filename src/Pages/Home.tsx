@@ -1,9 +1,12 @@
-import React from 'react'
+
+import MovieCard from "../Components/MovieCard"
+import Search from "../Components/Search"
 
 const Home = () => {
     return (
         <div>
-            {/* <h1>this is home section</h1> */}
+            <Search />
+            <MovieCard />
         </div>
     )
 }
