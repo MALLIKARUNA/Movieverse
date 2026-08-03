@@ -1,7 +1,7 @@
 const MovieCard = () => {
     return (
         <div>
-            <h1 className='font-bold m-1'>Watch Popular Movies</h1>
+            <h1 className='font-bold m-1'>Watch Popular Movies </h1>
 
             <div className='flex flex-wrap gap-1'>
 
@@ -107,6 +107,20 @@ const MovieCard = () => {
                         7.0
                     </p>
                     <p className='px-2'>Nayak</p>
+                </div>
+                <div className='relative overflow-hidden w-40 m-2'>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU1Xqn_Tw-5j4lg_Kiw9tyke4FBiHZFZqNpvl7kfY9gg&s=10" className=' rounded-lg w-40 h-50 px-2' alt="" />
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1'>
+                        9.0
+                    </p>
+                    <p className='px-2'>Dhurandhar</p>
+                </div>
+                <div className='relative overflow-hidden w-40 m-2'>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwq0eWrnC8MxuuiVT8D-OyicTlfPL0mPaPwMvle8tNXg&s" className=' rounded-lg w-40 h-50 px-2' alt="" />
+                    <p className='absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1'>
+                        9.5
+                    </p>
+                    <p className='px-2'>Dhurandhar 2</p>
                 </div>
             </div>
         </div>

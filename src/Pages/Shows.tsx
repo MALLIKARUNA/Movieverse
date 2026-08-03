@@ -1,6 +1,11 @@
+import Showcard from "../Components/Showcard"
+import Search from "../Components/Search"
 const Shows = () => {
     return (
-        <div>Shows</div>
+        <div>
+            <Search />
+            <Showcard />
+        </div>
     )
 }
 
