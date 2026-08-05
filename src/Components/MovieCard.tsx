@@ -1,5 +1,8 @@
-const MovieCard = ({ search = "" }) => {
 
+import { useNavigate } from "react-router-dom"
+import MovieDetails from "../Pages/MovieDetails"
+const MovieCard = ({ search = "" }) => {
+    const navigate = useNavigate()
     const movies = [
         {
             name: "Avengers Endgame",
@@ -75,6 +78,11 @@ const MovieCard = ({ search = "" }) => {
             name: "Dhurandhar 2",
             rating: "9.5",
             image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwq0eWrnC8MxuuiVT8D-OyicTlfPL0mPaPwMvle8tNXg&s"
+        },
+        {
+            name: "DNA",
+            rating: "7,4",
+            image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0dk1qxFS4cdWPvk3hVq2UZx0BaPTxQTAvtc9oX99Q-Q&s=10"
         }
     ]
     const filteredMovies = movies.filter((movie) => // movies matching the card
@@ -95,7 +103,8 @@ const MovieCard = ({ search = "" }) => {
                     {filteredMovies.map((movie) => ( //map it is used created the every filter card
                         <div
                             key={movie.name}
-                            className="relative overflow-hidden w-40 m-2"
+                            onClick={() => navigate("/MovieDetails")}
+                            className="relative overflow-hidden w-40 m-2 cursor-pointer transition-transform duration-300 hover:scale-105"
                         >
                             <img
                                 src={movie.image}

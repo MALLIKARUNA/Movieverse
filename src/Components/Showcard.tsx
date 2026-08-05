@@ -50,7 +50,7 @@ const Shows = ({ search = "" }) => {
         <div>
             <h1>Popular TV & Web Series</h1>
             {filtershow.length === 0 ? (
-                <p className="m-3 font-bold text-red-500">
+                <p className="m-3   font-bold text-red-500">
                     shows not found
                 </p>
             ) : (
@@ -58,14 +58,14 @@ const Shows = ({ search = "" }) => {
                     {filtershow.map((shows) => (
                         <div
                             key={shows.name}
-                            className="relative overflow-hidden w-40 m-2"
+                            className="relative overflow-hidden w-40 m-2 cursor-pointer transition-transform duration-300 hover:scale-105"
                         >
                             <img
                                 src={shows.image}
                                 className="rounded-lg w-40 h-50 px-2"
                                 alt={shows.name}
                             />
-                            <p className="absolute bg-black font-semibold text-yellow-400 bottom-6 right-3 rounded px-1">
+                            <p className="absolute bg-black font-semibold text-yellow-400 bottom-12 right-3 rounded px-1">
                                 {shows.rating}
                             </p>
 
