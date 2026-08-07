@@ -1,9 +1,20 @@
 
 import { useNavigate } from "react-router-dom"
-import MovieDetails from "../Details/MovieDetails"
-const MovieCard = ({ search = "" }) => {
+
+interface MovieCardProps {
+    search?: string
+}
+
+interface Movie {
+    name: string
+    rating: string
+    image: string
+}
+
+const MovieCard = ({ search = "" }: MovieCardProps) => {
     const navigate = useNavigate()
-    const movies = [
+
+    const movies: Movie[] = [
         {
             name: "Avengers Endgame",
             rating: "8.9",
@@ -81,26 +92,28 @@ const MovieCard = ({ search = "" }) => {
         },
         {
             name: "DNA",
-            rating: "7,4",
+            rating: "7.4",
             image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0dk1qxFS4cdWPvk3hVq2UZx0BaPTxQTAvtc9oX99Q-Q&s=10"
         }
     ]
-    const filteredMovies = movies.filter((movie) => // movies matching the card
+
+    const filteredMovies = movies.filter((movie) =>
         movie.name.toLowerCase().includes(search.toLowerCase())
     )
+
     return (
         <div>
             <h1 className="font-bold m-1">
                 Watch Popular Movies
             </h1>
 
-            {filteredMovies.length === 0 ? ( // it is used ternary opater
+            {filteredMovies.length === 0 ? (
                 <p className="m-3 font-bold text-red-500">
                     Movie not found
                 </p>
             ) : (
                 <div className="flex flex-wrap gap-1">
-                    {filteredMovies.map((movie) => ( //map it is used created the every filter card
+                    {filteredMovies.map((movie) => (
                         <div
                             key={movie.name}
                             onClick={() => navigate("/MovieDetails")}
@@ -128,3 +141,4 @@ const MovieCard = ({ search = "" }) => {
 }
 
 export default MovieCard
+
