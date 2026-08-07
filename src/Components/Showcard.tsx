@@ -48,7 +48,7 @@ const Shows = ({ search = "" }) => {
     )
     return (
         <div>
-            <h1>Popular TV & Web Series</h1>
+            <h1 className="font-bold m-1">Popular TV & Web Series</h1>
             {filtershow.length === 0 ? (
                 <p className="m-3   font-bold text-red-500">
                     shows not found

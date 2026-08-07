@@ -9,7 +9,9 @@ const Shows = () => {
 
         <div>
 
-            <Search search={search} setSearch={setSearch} setSearched={setsearched} />
+            <Search
+                search={search} setSearch={setSearch}
+                setSearched={setsearched} />
             <Showcard search={searched} />
         </div>
     )

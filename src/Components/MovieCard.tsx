@@ -1,6 +1,6 @@
 
 import { useNavigate } from "react-router-dom"
-import MovieDetails from "../Pages/MovieDetails"
+import MovieDetails from "../Details/MovieDetails"
 const MovieCard = ({ search = "" }) => {
     const navigate = useNavigate()
     const movies = [

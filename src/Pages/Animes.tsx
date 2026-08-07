@@ -1,6 +1,21 @@
-const Animes = () => {
+import { useState } from 'react'
+import AnimesCard from '../Components/Animis'
+import Search from '../Components/Search'
+
+function Animes() {
+    const [search, setSearch] = useState("")
+    const [searched, setSearched] = useState("")
+
     return (
-        <div>Animes</div>
+        <div>
+            <Search
+                search={search}
+                setSearch={setSearch}
+                setSearched={setSearched}
+            />
+
+            <AnimesCard search={searched} />
+        </div>
     )
 }
 

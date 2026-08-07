@@ -5,7 +5,7 @@ import Navbar from "./Components/Navbar";
 import Movies from "./Pages/Movies.tsx";
 import Shows from "./Pages/Shows.tsx";
 import Animes from "./Pages/Animes.tsx";
-import MovieDetails from "./Pages/MovieDetails.tsx";
+import MovieDetails from "./Details/MovieDetails.tsx";
 
 
 const App = () => {
