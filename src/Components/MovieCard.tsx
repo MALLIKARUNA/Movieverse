@@ -116,7 +116,7 @@ const MovieCard = ({ search = "" }: MovieCardProps) => {
                     {filteredMovies.map((movie) => (
                         <div
                             key={movie.name}
-                            onClick={() => navigate("/MovieDetails")}
+                            onClick={() => navigate(`/movie/${movie.name}`)}
                             className="relative overflow-hidden w-40 m-2 cursor-pointer transition-transform duration-300 hover:scale-105"
                         >
                             <img
