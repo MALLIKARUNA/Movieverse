@@ -35,7 +35,7 @@ const Search = ({ search, setSearch, setSearched }: SearchProps) => {
 
     return (
         <div className="mt-9 flex justify-center">
-            <div className="flex w-full max-w-xl overflow-hidden rounded-lg border border-gray-300 bg-white">
+            <div className="flex w-full max-w-xl text-black overflow-hidden rounded-lg border border-gray-300 bg-white">
 
                 <input
                     type="text"

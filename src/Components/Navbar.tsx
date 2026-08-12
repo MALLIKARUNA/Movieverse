@@ -9,10 +9,10 @@ const Navbar = () => {
                 <h1>MovieVerse</h1>
             </div>
             <div className='flex gap-8 justify-between'>
-                <Link to="/" className='p-2 font-bold hover:bg-amber-800'>Home</Link>
-                <Link to="Movies" className='p-2 font-bold hover:bg-amber-800'>Movies</Link>
-                <Link to="shows" className='p-2 font-bold hover:bg-amber-800'>Shows</Link>
-                <Link to="animes" className='p-2 font-bold hover:bg-amber-800'>Animes</Link>
+                <Link to="/" className='p-2 font-bold hover:bg-amber-800 rounded-md transition-colors'>Home</Link>
+                <Link to="/movies" className='p-2 font-bold hover:bg-amber-800 rounded-md transition-colors'>Movies</Link>
+                <Link to="/shows" className='p-2 font-bold hover:bg-amber-800 rounded-md transition-colors'>Shows</Link>
+                <Link to="/animes" className='p-2 font-bold hover:bg-amber-800 rounded-md transition-colors'>Animes</Link>
             </div>
 
         </div>

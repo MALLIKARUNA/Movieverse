@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import AnimesCard from '../Components/Animis'
+import AnimesCard from '../Components/Animes'
 import Search from '../Components/Search'
 
 function Animes() {

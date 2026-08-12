@@ -11,7 +11,7 @@ const WatchMovie = () => {
         "RRR": "/videos/rrr.mp4",
     }
 
-    const videoSrc = name ? videos[name] : undefined
+    const videoSrc = name ? (videos[name] || "/videos/sample.mp4") : undefined
 
     return (
         <div className="p-5">
